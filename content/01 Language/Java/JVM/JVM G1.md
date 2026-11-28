@@ -1,0 +1,1 @@
+G1（Garbage-First） 是现代 JVM 的最主流收集器。G1 不再把堆直接分为连续的新生代和老年代，而是划分成很多大小相等的 Region。这些 Region 的角色可以在 Eden Region、Survivor Region、Old Region、Humongous Region 之间切换。
