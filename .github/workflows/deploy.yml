@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - v5
+    paths-ignore:
+      - "README.md"
   workflow_dispatch:
 
 permissions:
