@@ -13,3 +13,7 @@ configuration:
     - "**/.obsidian/**"
     - "**/.trash/**"
     - "**/.DS_Store"
+
+plugins:
+  - source: "@quartz-community/graph"
+    enabled: false

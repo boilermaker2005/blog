@@ -1,3 +1,12 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+// Give articles more room on desktop while retaining the responsive layouts.
+@media all and ($desktop) {
+  .page[data-frame="default"] {
+    max-width: 1800px;
+
+    & > #quartz-body {
+      grid-template-columns: 260px minmax(0, 1fr) 260px;
+    }
+  }
+}
