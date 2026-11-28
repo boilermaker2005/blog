@@ -1,0 +1,15 @@
+extends: default
+
+configuration:
+  pageTitle: "Boilermaker Blog"
+  locale: zh-CN
+  baseUrl: "boilermaker2005.github.io/blog"
+  analytics: null
+
+  links:
+    markdownLinkResolution: shortest
+
+  ignorePatterns:
+    - "**/.obsidian/**"
+    - "**/.trash/**"
+    - "**/.DS_Store"
