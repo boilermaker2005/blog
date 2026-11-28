@@ -1,15 +1,8 @@
 ---
-title: Boilermaker Blog 技术博客
+title: Code is cheap. Show me the docs.
 ---
 
-# Java
-- [[Language/Java]]
 
-# MySQL
-- [[数据存储/MySQL]]
 
-# 计算机基础
-- [[计算机基础]]
+# 👏 欢迎 👏
 
-# 其他
-- [[组件]]
